@@ -1,9 +1,5 @@
 This page describes the technologies to be used to implement suneido.js. Since it's a wiki page, it can host discussions or perhaps even arguments about how to implement suneido.js. But at the end of the day, it will contain direction and guidance for how to implement suneido.js.
 
-[Andrew, here's my thoughts. Edit them furiously or tell me to piss off if you don't want to work this way. Take my thoughts more as an example of what this page might look like, rather than a strict declaration of how I think suneido.js should work.]
-
-[Also, you better decide whether suneido.js is really the name, because we're starting to type it in a lot of places. :-).]
-
 A key decision that will drive much of the implementation is what goes in the browser versus the back end? To maintain compatibility with existing Suneido code, putting as much of the execution at possible in the browser is a better fit. The back end is then mostly a data server, and server for the images, JavaScript, HTML templates, etc.
 
 Based on that decision:
