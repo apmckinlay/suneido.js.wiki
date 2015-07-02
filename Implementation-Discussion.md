@@ -8,6 +8,7 @@ Based on that decision:
 * The CSS will be written in [SASS](http://sass-lang.com/)
 * We will pick one or more JavaScript and CSS frameworks that support responsive design, and browser-oriented web application design
 * We will develop JavaScript and CSS frameworks that supports mapping the Suneido UI model to the JavaScript and CSS frameworks chosen
+* Use a module system such as [RequireJS](http://requirejs.org/)
 
 ## JavaScript Frameworks
 [Angular.js](https://angularjs.org/) is the heavyweight in this space, but apparently version 2.0, currently in development, is not going to be at all backwards compatible with 1.x. 
