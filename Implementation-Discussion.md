@@ -13,7 +13,9 @@ Based on that decision:
 ## JavaScript Frameworks
 [Angular.js](https://angularjs.org/) is the heavyweight in this space, but apparently version 2.0, currently in development, is not going to be at all backwards compatible with 1.x. 
 
-[Ember.js](http://emberjs.com/) is highly regarded as well.
+[Ember.js](http://emberjs.com/) is highly regarded as well, although its emphasis on doing everything the Ember way may not be ideal.
+
+[React](https://facebook.github.io/react) might be an option. Its component based approach might be a good fit with Suneido's current (Win32) component based UI.
 
 It's not clear to me whether these provide UI widgets, or you're expected to find them yourself. The current reigning widget champion is [jQuery](https://jquery.com/) and [jQueryMobile](http://jquerymobile.com/). One very irritating thing about the two jQuery libraries is that they're not compatible. Perhaps you can use jQueryMobile for everything. That would need to be investigated.
 
