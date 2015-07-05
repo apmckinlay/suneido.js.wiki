@@ -15,7 +15,7 @@ Based on that decision:
 
 [Ember.js](http://emberjs.com/) is highly regarded as well, although its emphasis on doing everything the Ember way may not be ideal.
 
-[React](https://facebook.github.io/react) might be an option. Its component based approach might be a good fit with Suneido's current (Win32) component based UI.
+[React](https://facebook.github.io/react) might be an option. Its component based approach might be a good fit with Suneido's current (Win32) component based UI. React also seems to support a style of programming that [minimizes the amount of CSS in style sheets](https://css-tricks.com/the-debate-around-do-we-even-need-css-anymore/). This style might fit well with the suneido.js approach.
 
 It's not clear to me whether these provide UI widgets, or you're expected to find them yourself. The current reigning widget champion is [jQuery](https://jquery.com/) and [jQueryMobile](http://jquerymobile.com/). One very irritating thing about the two jQuery libraries is that they're not compatible. Perhaps you can use jQueryMobile for everything. That would need to be investigated.
 
