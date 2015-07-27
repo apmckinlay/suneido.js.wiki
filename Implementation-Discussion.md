@@ -26,4 +26,4 @@ Since Suneido's database was designed for relatively small numbers of concurrent
 
 Potentially you might want to run a front end web server to proxy to the jSuneido instances.
 
-Currently Suneido's web server does not support persistent connections or streaming for large uploads/downloads. This can and should be added. We might also want to add support HTTP 2, especially if we decide to make each global definition (library record) a separate resource.
+Currently Suneido's web server does not support ~~persistent connections or~~ streaming for large uploads/downloads. This can and should be added. We might also want to add support HTTP 2, especially if we decide to make each global definition (library record) a separate resource.
